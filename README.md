@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portal Digital & Aplikasi PWA RW 08 Pondok Kopi
 
-## Getting Started
+Aplikasi web dan **Progressive Web App (PWA)** terpadu untuk tingkat RW (dapat diinstal di **Android** dan **iOS**), menggabungkan empat pilar utama:
+1. **Portal Informasi Publik & Profil RW:** Visi misi, sejarah, wilayah RT, tata tertib, berita/pengumuman/agenda, struktur kepengurusan lengkap (Pengurus RW, Ketua RT, Karang Taruna, PKK, Posyandu, DKM, Tim Security), serta Kontak Darurat *one-tap call/WhatsApp* (tersedia saat offline).
+2. **Layanan Administrasi Mandiri & Pengaduan:** Pengajuan surat pengantar online (lampiran KTP/KK disimpan privat) dan laporan/aspirasi warga (wajib daftar & login akun warga).
+3. **Transparansi Keuangan:** Ringkasan saldo kas, perbandingan pemasukan vs pengeluaran, buku kas umum dengan filter bulan/jenis, dan bukti nota.
+4. **Pemberdayaan Komunitas:** Direktori UMKM & jasa warga dengan pendaftaran mandiri dan moderasi Admin.
 
-First, run the development server:
+Dilengkapi **Panel Admin (`/admin`)** dengan autentikasi dan fitur **CRUD lengkap** untuk seluruh modul + Audit Log.
 
+---
+
+## Panduan Setup & Menjalankan Aplikasi
+
+### 1. Instalasi Dependensi
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Setup Database & Storage di Supabase
+1. Buat project gratis di [supabase.com](https://supabase.com).
+2. Buka **SQL Editor** di dashboard Supabase, lalu jalankan isi file:
+   - `supabase/schema.sql` (membuat tabel, trigger, RLS policies, serta bucket `public-assets` dan `private-documents`).
+   - `supabase/seed.sql` (mengisi data awal RW 08 Pondok Kopi).
+3. Salin `.env.example` menjadi `.env.local` dan isi kredensial project Supabase Anda:
+   ```env
+   NEXT_PUBLIC_SUPABASE_URL=https://xxxxx.supabase.co
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOi...
+   ```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Membuat Akun Admin Pertama
+1. Jalankan aplikasi (`npm run dev`), lalu daftar akun melalui halaman `/register` (atau buat user dari **Authentication -> Users** di Supabase).
+2. Di **SQL Editor** Supabase, jadikan akun tersebut sebagai `admin`:
+   ```sql
+   update public.profiles
+   set role = 'admin'
+   where email = 'email-admin@contoh.com';
+   ```
+3. Login di `/login` dan buka `/admin`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Menjalankan Mode Pengembangan & Build Produksi
+```bash
+npm run dev
+```
+Buka `http://localhost:3000`.
 
-## Learn More
+Untuk build produksi:
+```bash
+npm run build
+npm run start
+```
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 5. Catatan Instalasi PWA (Android & iOS)
+- Deploy ke hosting HTTPS (misalnya **Vercel**) agar Service Worker dan instalasi PWA aktif penuh di smartphone.
+- **Android (Chrome/Edge):** Banner instalasi akan muncul otomatis atau melalui menu browser *"Install app"*.
+- **iOS (Safari iPhone/iPad):** Ketuk ikon **Share** di Safari -> pilih **Add to Home Screen (Tambah ke Layar Utama)**.
