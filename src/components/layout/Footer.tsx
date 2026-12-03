@@ -8,12 +8,12 @@ export function Footer({ settings }: { settings: RwSettings }) {
       <div className="mx-auto max-w-6xl px-4 py-8 grid gap-6 sm:grid-cols-3 text-sm text-slate-600">
         <div className="space-y-2">
           <div className="flex items-center gap-2 font-bold text-slate-900">
-            <Building2 className="h-4 w-4 text-emerald-700" />
+            <Building2 className="h-4 w-4 text-sky-600" />
             <span>{settings.rw_name}</span>
           </div>
           <p className="text-xs leading-relaxed">{settings.tagline}</p>
           <div className="flex items-start gap-1.5 text-xs text-slate-500 pt-1">
-            <MapPin className="h-3.5 w-3.5 shrink-0 mt-0.5 text-emerald-700" />
+            <MapPin className="h-3.5 w-3.5 shrink-0 mt-0.5 text-sky-600" />
             <span>{settings.secretariat_address}</span>
           </div>
         </div>
@@ -22,27 +22,27 @@ export function Footer({ settings }: { settings: RwSettings }) {
           <p className="font-semibold text-slate-900">Portal Warga</p>
           <ul className="space-y-1.5 text-xs">
             <li>
-              <Link href="/profil" className="hover:text-emerald-700">
+              <Link href="/profil" className="hover:text-sky-600">
                 Profil, Visi & Misi
               </Link>
             </li>
             <li>
-              <Link href="/pengurus" className="hover:text-emerald-700">
+              <Link href="/pengurus" className="hover:text-sky-600">
                 Struktur Kepengurusan & Lembaga
               </Link>
             </li>
             <li>
-              <Link href="/galeri" className="hover:text-emerald-700">
+              <Link href="/galeri" className="hover:text-sky-600">
                 Galeri Kegiatan Warga
               </Link>
             </li>
             <li>
-              <Link href="/darurat" className="hover:text-emerald-700">
+              <Link href="/darurat" className="hover:text-sky-600">
                 Kontak Darurat 24 Jam
               </Link>
             </li>
             <li>
-              <Link href="/layanan/pengaduan" className="hover:text-emerald-700">
+              <Link href="/layanan/pengaduan" className="hover:text-sky-600">
                 Aspirasi & Keluhan Warga
               </Link>
             </li>
@@ -59,7 +59,7 @@ export function Footer({ settings }: { settings: RwSettings }) {
             href="/admin"
             className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100"
           >
-            <ShieldCheck className="h-3.5 w-3.5 text-emerald-700" />
+            <ShieldCheck className="h-3.5 w-3.5 text-sky-600" />
             Login Panel Admin
           </Link>
         </div>

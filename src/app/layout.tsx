@@ -37,6 +37,7 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
+      { url: "/icons/favicon-48x48.png", sizes: "48x48", type: "image/png" },
       { url: "/icons/icon-192x192.png", sizes: "192x192", type: "image/png" },
       { url: "/icons/icon-512x512.png", sizes: "512x512", type: "image/png" },
     ],
@@ -54,7 +55,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#047857",
+  themeColor: "#0284c7",
 };
 
 export default async function RootLayout({
@@ -79,7 +80,7 @@ export default async function RootLayout({
         {!supabaseReady && (
           <div className="bg-slate-900 px-4 py-1.5 text-center text-[11px] text-slate-200">
             Mode Preview Lokal (Data Contoh). Isi{" "}
-            <code className="rounded bg-slate-800 px-1 py-0.5 text-emerald-300">
+            <code className="rounded bg-slate-800 px-1 py-0.5 text-sky-300">
               .env.local
             </code>{" "}
             dengan kredensial Supabase untuk mengaktifkan database &amp; login.

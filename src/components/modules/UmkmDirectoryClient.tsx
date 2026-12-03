@@ -37,7 +37,7 @@ export function UmkmDirectoryClient({ items }: { items: UmkmListing[] }) {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Cari produk, jasa, atau nama usaha warga..."
-          className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm focus:border-emerald-500 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -50,7 +50,7 @@ export function UmkmDirectoryClient({ items }: { items: UmkmListing[] }) {
             className={cn(
               "shrink-0 rounded-xl px-3.5 py-2 text-xs font-semibold border transition-colors",
               category === cat
-                ? "bg-emerald-700 text-white border-emerald-700"
+                ? "bg-sky-600 text-white border-sky-700"
                 : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
             )}
           >
@@ -79,14 +79,14 @@ export function UmkmDirectoryClient({ items }: { items: UmkmListing[] }) {
                     className="h-40 w-full object-cover"
                   />
                 ) : (
-                  <div className="h-32 w-full bg-emerald-50 flex items-center justify-center text-emerald-700">
+                  <div className="h-32 w-full bg-sky-50 flex items-center justify-center text-sky-600">
                     <Store className="h-10 w-10 opacity-40" />
                   </div>
                 )}
 
                 <div className="p-4 space-y-2">
                   <div className="flex items-center justify-between gap-2 text-xs">
-                    <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 font-semibold text-emerald-800">
+                    <span className="rounded-full bg-sky-50 border border-sky-200 px-2.5 py-0.5 font-semibold text-sky-800">
                       {item.category}
                     </span>
                     <span className="text-slate-500 font-medium">
@@ -100,7 +100,7 @@ export function UmkmDirectoryClient({ items }: { items: UmkmListing[] }) {
                     {item.description}
                   </p>
                   {item.price_range && (
-                    <p className="text-xs font-semibold text-emerald-700">
+                    <p className="text-xs font-semibold text-sky-600">
                       Kisaran harga: {item.price_range}
                     </p>
                   )}
@@ -122,7 +122,7 @@ export function UmkmDirectoryClient({ items }: { items: UmkmListing[] }) {
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 py-2.5 text-xs font-semibold text-white hover:bg-emerald-700"
+                  className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 py-2.5 text-xs font-semibold text-white hover:bg-sky-600"
                 >
                   <MessageCircle className="h-4 w-4" />
                   Hubungi via WhatsApp

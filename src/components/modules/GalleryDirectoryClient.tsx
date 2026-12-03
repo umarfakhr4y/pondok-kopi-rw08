@@ -50,7 +50,7 @@ export function GalleryDirectoryClient({ posts }: { posts: GalleryPost[] }) {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Cari dokumentasi kegiatan RW..."
-          className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm focus:border-emerald-500 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -61,7 +61,7 @@ export function GalleryDirectoryClient({ posts }: { posts: GalleryPost[] }) {
           className={cn(
             "rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors",
             category === "all"
-              ? "bg-emerald-700 text-white border-emerald-700"
+              ? "bg-sky-600 text-white border-sky-700"
               : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
           )}
         >
@@ -75,7 +75,7 @@ export function GalleryDirectoryClient({ posts }: { posts: GalleryPost[] }) {
             className={cn(
               "rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors",
               category.toLowerCase() === cat.label.toLowerCase()
-                ? "bg-emerald-700 text-white border-emerald-700"
+                ? "bg-sky-600 text-white border-sky-700"
                 : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
             )}
           >
@@ -98,7 +98,7 @@ export function GalleryDirectoryClient({ posts }: { posts: GalleryPost[] }) {
               <Link
                 key={post.id}
                 href={`/galeri/${post.slug}`}
-                className="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-2xs hover:border-emerald-300 hover:shadow-sm transition-all flex flex-col"
+                className="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-2xs hover:border-sky-300 hover:shadow-sm transition-all flex flex-col"
               >
                 <div className="relative aspect-video w-full bg-slate-100 overflow-hidden">
                   {cover ? (
@@ -124,14 +124,14 @@ export function GalleryDirectoryClient({ posts }: { posts: GalleryPost[] }) {
                 <div className="p-4 space-y-2 flex-1 flex flex-col justify-between">
                   <div className="space-y-1.5">
                     <div className="flex items-center justify-between gap-2 text-xs">
-                      <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 font-semibold text-emerald-800">
+                      <span className="rounded-full bg-sky-50 border border-sky-200 px-2.5 py-0.5 font-semibold text-sky-800">
                         {post.category}
                       </span>
                       <span className="text-[11px] text-slate-400">
                         {formatDate(post.created_at)}
                       </span>
                     </div>
-                    <h2 className="font-bold text-slate-900 line-clamp-2 group-hover:text-emerald-700">
+                    <h2 className="font-bold text-slate-900 line-clamp-2 group-hover:text-sky-600">
                       {post.title}
                     </h2>
                     <p className="text-xs text-slate-600 line-clamp-3">
@@ -141,7 +141,7 @@ export function GalleryDirectoryClient({ posts }: { posts: GalleryPost[] }) {
 
                   {post.activity_date && (
                     <div className="pt-2 border-t border-slate-100 flex items-center gap-1.5 text-[11px] text-slate-500">
-                      <CalendarDays className="h-3.5 w-3.5 text-emerald-700" />
+                      <CalendarDays className="h-3.5 w-3.5 text-sky-600" />
                       <span>Kegiatan: {formatDate(post.activity_date)}</span>
                     </div>
                   )}

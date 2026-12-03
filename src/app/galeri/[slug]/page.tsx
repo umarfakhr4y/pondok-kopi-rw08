@@ -23,7 +23,7 @@ export default async function GaleriDetailPage({
     <article className="mx-auto max-w-4xl px-4 py-6 space-y-6">
       <Link
         href="/galeri"
-        className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:underline"
+        className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-600 hover:underline"
       >
         <ArrowLeft className="h-4 w-4" />
         Kembali ke Galeri Kegiatan
@@ -31,7 +31,7 @@ export default async function GaleriDetailPage({
 
       <div className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-2xs space-y-5">
         <div className="flex flex-wrap items-center gap-2 text-xs">
-          <span className="rounded-full bg-emerald-50 border border-emerald-200 px-3 py-0.5 font-semibold text-emerald-800">
+          <span className="rounded-full bg-sky-50 border border-sky-200 px-3 py-0.5 font-semibold text-sky-800">
             {post.category}
           </span>
           <span className="inline-flex items-center gap-1 text-slate-500">
@@ -40,7 +40,7 @@ export default async function GaleriDetailPage({
           </span>
           {post.activity_date && (
             <span className="inline-flex items-center gap-1 text-slate-500">
-              <CalendarDays className="h-3.5 w-3.5 text-emerald-700" />
+              <CalendarDays className="h-3.5 w-3.5 text-sky-600" />
               Tanggal Kegiatan: {formatDate(post.activity_date)}
             </span>
           )}
@@ -56,7 +56,7 @@ export default async function GaleriDetailPage({
 
         <div className="pt-2 space-y-3">
           <p className="text-xs font-bold uppercase tracking-wide text-slate-500 flex items-center gap-1.5">
-            <Images className="h-4 w-4 text-emerald-700" />
+            <Images className="h-4 w-4 text-sky-600" />
             Dokumentasi Foto ({post.image_urls?.length ?? 0})
           </p>
           <GalleryDetailClient

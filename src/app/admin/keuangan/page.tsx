@@ -1,3 +1,5 @@
+import { notFound } from "next/navigation";
+import { FEATURES } from "@/lib/features";
 import { getFinanceTransactions } from "@/lib/data";
 import { getCurrentUserWithProfile } from "@/lib/supabase/server";
 import { AdminFinanceClient } from "@/components/admin/AdminFinanceClient";
@@ -5,6 +7,10 @@ import { AdminFinanceClient } from "@/components/admin/AdminFinanceClient";
 export const dynamic = "force-dynamic";
 
 export default async function AdminKeuanganPage() {
+  if (!FEATURES.finance) {
+    notFound();
+  }
+
   const [transactions, { profile }] = await Promise.all([
     getFinanceTransactions(),
     getCurrentUserWithProfile(),

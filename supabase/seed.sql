@@ -129,9 +129,9 @@ insert into public.posts (type, category, title, slug, content, event_date, even
   (
     'pengumuman',
     'Umum',
-    'Peluncuran Portal Digital & Aplikasi PWA RW 08 Pondok Kopi',
+    'Pemberitahuan: Website Portal RW 08 Masih Dalam Proses Pengembangan',
     'peluncuran-portal-digital-rw-08-pondok-kopi',
-    E'Assalamu''alaikum Wr. Wb. dan Salam Sejahtera untuk seluruh warga RW 08 Pondok Kopi.\n\nKini informasi pengurus, kontak darurat, pengajuan surat pengantar, laporan warga, transparansi kas RW, hingga direktori UMKM warga dapat diakses melalui satu aplikasi PWA di HP Android maupun iPhone.\n\nSilakan pasang aplikasi ini ke Layar Utama (Home Screen) ponsel Anda agar lebih cepat diakses kapan saja.',
+    E'Assalamu''alaikum Wr. Wb. dan Salam Sejahtera untuk seluruh warga RW 08 Pondok Kopi.\n\nWebsite Portal Digital RW 08 Pondok Kopi saat ini masih dalam proses pengembangan (development) dan uji coba. Mohon maaf apabila masih terdapat fitur atau data yang belum lengkap.\n\nMasukan serta saran warga sangat kami harapkan untuk penyempurnaan layanan ini.',
     null,
     null,
     true,

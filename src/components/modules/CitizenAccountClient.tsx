@@ -102,7 +102,7 @@ export function CitizenAccountClient({
   return (
     <div className="space-y-6">
       {createdBanner && (
-        <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900">
+        <div className="rounded-2xl border border-sky-200 bg-sky-50 p-4 text-sm text-sky-900">
           {createdBanner === "umkm"
             ? "Pendaftaran UMKM berhasil dikirim dan sedang menunggu moderasi Admin RW."
             : `Pengajuan berhasil dikirim dengan nomor tiket ${createdBanner}. Pantau statusnya di bawah ini.`}
@@ -112,7 +112,7 @@ export function CitizenAccountClient({
       {/* Header Profil Ringkas */}
       <div className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="flex items-center gap-3.5">
-          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-100 text-emerald-800">
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-100 text-sky-800">
             <UserCircle2 className="h-7 w-7" />
           </div>
           <div>
@@ -176,7 +176,7 @@ export function CitizenAccountClient({
               className={cn(
                 "inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors",
                 activeTab === tab.key
-                  ? "bg-emerald-700 text-white border-emerald-700"
+                  ? "bg-sky-600 text-white border-sky-700"
                   : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
               )}
             >
@@ -196,7 +196,7 @@ export function CitizenAccountClient({
             </h2>
             <Link
               href="/layanan/surat"
-              className="rounded-xl bg-emerald-700 px-3.5 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
+              className="rounded-xl bg-sky-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-sky-700"
             >
               + Ajukan Surat Baru
             </Link>
@@ -243,7 +243,7 @@ export function CitizenAccountClient({
                       onClick={() =>
                         handleDownloadPrivate(item.result_file_path!)
                       }
-                      className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-3.5 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
+                      className="inline-flex items-center gap-1.5 rounded-xl bg-sky-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-sky-700"
                     >
                       <FileDown className="h-4 w-4" />
                       Unduh Surat Hasil (PDF)
@@ -264,7 +264,7 @@ export function CitizenAccountClient({
             </h2>
             <Link
               href="/layanan/pengaduan"
-              className="rounded-xl bg-emerald-700 px-3.5 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
+              className="rounded-xl bg-sky-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-sky-700"
             >
               + Buat Laporan Baru
             </Link>
@@ -297,7 +297,7 @@ export function CitizenAccountClient({
                   <h3 className="font-bold text-slate-900">{cmp.title}</h3>
                   <p className="text-xs text-slate-600">{cmp.description}</p>
                   {cmp.admin_response && (
-                    <div className="rounded-xl bg-emerald-50 border border-emerald-100 p-3 text-xs text-emerald-900">
+                    <div className="rounded-xl bg-sky-50 border border-sky-100 p-3 text-xs text-sky-900">
                       <strong>Tanggapan Pengurus:</strong> {cmp.admin_response}
                     </div>
                   )}
@@ -314,7 +314,7 @@ export function CitizenAccountClient({
             <h2 className="font-bold text-slate-900">Usaha UMKM Saya</h2>
             <Link
               href="/umkm/daftar"
-              className="rounded-xl bg-emerald-700 px-3.5 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
+              className="rounded-xl bg-sky-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-sky-700"
             >
               + Daftarkan Usaha
             </Link>
@@ -362,7 +362,7 @@ export function CitizenAccountClient({
         >
           <h2 className="font-bold text-slate-900">Perbarui Profil Warga</h2>
           {saveMsg && (
-            <div className="rounded-xl bg-emerald-50 border border-emerald-200 p-3 text-xs text-emerald-900">
+            <div className="rounded-xl bg-sky-50 border border-sky-200 p-3 text-xs text-sky-900">
               {saveMsg}
             </div>
           )}
@@ -421,7 +421,7 @@ export function CitizenAccountClient({
           <button
             type="submit"
             disabled={saving}
-            className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
+            className="inline-flex items-center gap-2 rounded-xl bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-sky-700 disabled:opacity-60"
           >
             <Save className="h-4 w-4" />
             {saving ? "Menyimpan..." : "Simpan Profil"}

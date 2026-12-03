@@ -5,16 +5,20 @@ import { usePathname } from "next/navigation";
 import {
   Home,
   FileText,
+  Images,
   Wallet,
   Store,
   Users,
 } from "lucide-react";
+import { FEATURES } from "@/lib/features";
 import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
   { href: "/", label: "Beranda", icon: Home },
   { href: "/layanan/surat", label: "Layanan", icon: FileText },
-  { href: "/keuangan", label: "Keuangan", icon: Wallet },
+  FEATURES.finance
+    ? { href: "/keuangan", label: "Keuangan", icon: Wallet }
+    : { href: "/galeri", label: "Galeri", icon: Images },
   { href: "/umkm", label: "UMKM", icon: Store },
   { href: "/pengurus", label: "Pengurus", icon: Users },
 ];
@@ -45,7 +49,7 @@ export function MobileBottomNav() {
               className={cn(
                 "flex flex-col items-center justify-center gap-1 text-[11px] font-medium transition-colors",
                 isActive
-                  ? "text-emerald-700 font-semibold"
+                  ? "text-sky-600 font-semibold"
                   : "text-slate-500 hover:text-slate-800"
               )}
             >

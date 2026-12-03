@@ -104,7 +104,7 @@ export function LetterRequestForm({
           required
           value={letterTypeId}
           onChange={(e) => setLetterTypeId(e.target.value)}
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         >
           {letterTypes.map((lt) => (
             <option key={lt.id} value={lt.id}>
@@ -115,19 +115,19 @@ export function LetterRequestForm({
       </div>
 
       {selectedType && (
-        <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 space-y-2">
+        <div className="rounded-xl border border-sky-200 bg-sky-50/70 p-4 space-y-2">
           {selectedType.description && (
             <p className="text-xs text-slate-700">{selectedType.description}</p>
           )}
           {selectedType.requirements.length > 0 && (
             <div>
-              <p className="text-xs font-bold text-emerald-900">
+              <p className="text-xs font-bold text-sky-900">
                 Persyaratan Dokumen:
               </p>
-              <ul className="mt-1 space-y-1 text-xs text-emerald-800">
+              <ul className="mt-1 space-y-1 text-xs text-sky-800">
                 {selectedType.requirements.map((req) => (
                   <li key={req} className="flex items-center gap-1.5">
-                    <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-emerald-700" />
+                    <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-sky-600" />
                     <span>{req}</span>
                   </li>
                 ))}
@@ -147,7 +147,7 @@ export function LetterRequestForm({
             required
             value={applicantName}
             onChange={(e) => setApplicantName(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           />
         </div>
 
@@ -160,7 +160,7 @@ export function LetterRequestForm({
             required
             value={applicantPhone}
             onChange={(e) => setApplicantPhone(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           />
         </div>
       </div>
@@ -173,7 +173,7 @@ export function LetterRequestForm({
           <select
             value={rtNumber}
             onChange={(e) => setRtNumber(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           >
             {rtList.map((rt) => (
               <option key={rt} value={rt}>
@@ -192,7 +192,7 @@ export function LetterRequestForm({
             required
             value={address}
             onChange={(e) => setAddress(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           />
         </div>
       </div>
@@ -207,7 +207,7 @@ export function LetterRequestForm({
           value={purpose}
           onChange={(e) => setPurpose(e.target.value)}
           placeholder="Contoh: Untuk pengurusan perpanjangan KTP / persyaratan melamar kerja..."
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -235,7 +235,7 @@ export function LetterRequestForm({
       <button
         type="submit"
         disabled={loading}
-        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-700 py-3 text-sm font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
+        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 py-3 text-sm font-semibold text-white hover:bg-sky-700 disabled:opacity-60"
       >
         {loading ? (
           <Loader2 className="h-4 w-4 animate-spin" />

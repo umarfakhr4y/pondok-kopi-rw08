@@ -103,7 +103,7 @@ export function UmkmRegisterForm({
             value={businessName}
             onChange={(e) => setBusinessName(e.target.value)}
             placeholder="Contoh: Dapur Kue Bu Rina"
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           />
         </div>
 
@@ -114,7 +114,7 @@ export function UmkmRegisterForm({
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           >
             {UMKM_CATEGORIES.map((c) => (
               <option key={c} value={c}>
@@ -135,7 +135,7 @@ export function UmkmRegisterForm({
           value={description}
           onChange={(e) => setDescription(e.target.value)}
           placeholder="Jelaskan produk atau jasa yang ditawarkan..."
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -149,7 +149,7 @@ export function UmkmRegisterForm({
             value={priceRange}
             onChange={(e) => setPriceRange(e.target.value)}
             placeholder="Contoh: Rp 15.000 - Rp 50.000"
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           />
         </div>
 
@@ -162,7 +162,7 @@ export function UmkmRegisterForm({
             required
             value={ownerName}
             onChange={(e) => setOwnerName(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           />
         </div>
       </div>
@@ -177,7 +177,7 @@ export function UmkmRegisterForm({
             required
             value={whatsapp}
             onChange={(e) => setWhatsapp(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           />
         </div>
 
@@ -188,7 +188,7 @@ export function UmkmRegisterForm({
           <select
             value={rtNumber}
             onChange={(e) => setRtNumber(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           >
             {rtList.map((rt) => (
               <option key={rt} value={rt}>
@@ -206,7 +206,7 @@ export function UmkmRegisterForm({
             type="text"
             value={address}
             onChange={(e) => setAddress(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           />
         </div>
       </div>
@@ -232,7 +232,7 @@ export function UmkmRegisterForm({
       <button
         type="submit"
         disabled={loading}
-        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-700 py-3 text-sm font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
+        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 py-3 text-sm font-semibold text-white hover:bg-sky-700 disabled:opacity-60"
       >
         {loading ? (
           <Loader2 className="h-4 w-4 animate-spin" />

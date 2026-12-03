@@ -136,7 +136,7 @@ export function EmergencyClient({
                       {contact.category}
                     </Link>
                     {contact.is_24h && (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-700">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-sky-50 px-2 py-0.5 text-[11px] font-semibold text-sky-600">
                         <Clock className="h-3 w-3" />
                         Siaga 24 Jam
                       </span>
@@ -171,7 +171,7 @@ export function EmergencyClient({
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 py-2.5 text-xs font-semibold text-white hover:bg-emerald-700"
+                      className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-sky-600 py-2.5 text-xs font-semibold text-white hover:bg-sky-600"
                     >
                       <MessageCircle className="h-4 w-4" />
                       WhatsApp

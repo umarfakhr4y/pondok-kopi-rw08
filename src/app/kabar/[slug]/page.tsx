@@ -22,7 +22,7 @@ export default async function KabarDetailPage({
     <article className="mx-auto max-w-3xl px-4 py-6 space-y-6">
       <Link
         href="/kabar"
-        className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:underline"
+        className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-600 hover:underline"
       >
         <ArrowLeft className="h-4 w-4" />
         Kembali ke Kabar &amp; Agenda
@@ -39,7 +39,7 @@ export default async function KabarDetailPage({
         )}
         <div className="p-6 sm:p-8 space-y-4">
           <div className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="rounded-full bg-emerald-50 border border-emerald-200 px-3 py-0.5 font-semibold text-emerald-800 capitalize">
+            <span className="rounded-full bg-sky-50 border border-sky-200 px-3 py-0.5 font-semibold text-sky-800 capitalize">
               {post.type} • {post.category}
             </span>
             <span className="text-slate-400">
@@ -55,7 +55,7 @@ export default async function KabarDetailPage({
             <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-1.5 text-sm text-slate-700">
               {post.event_date && (
                 <p className="flex items-center gap-2">
-                  <CalendarDays className="h-4 w-4 text-emerald-700" />
+                  <CalendarDays className="h-4 w-4 text-sky-600" />
                   <span>
                     <strong>Waktu:</strong> {formatDate(post.event_date, true)}
                   </span>
@@ -63,7 +63,7 @@ export default async function KabarDetailPage({
               )}
               {post.event_location && (
                 <p className="flex items-center gap-2">
-                  <MapPin className="h-4 w-4 text-emerald-700" />
+                  <MapPin className="h-4 w-4 text-sky-600" />
                   <span>
                     <strong>Lokasi:</strong> {post.event_location}
                   </span>

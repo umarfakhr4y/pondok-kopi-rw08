@@ -410,10 +410,10 @@ export const DEMO_POSTS: Post[] = [
     id: "demo-post-1",
     type: "pengumuman",
     category: "Umum",
-    title: "Peluncuran Portal Digital & Aplikasi PWA RW 08 Pondok Kopi",
+    title: "Pemberitahuan: Website Portal RW 08 Masih Dalam Proses Pengembangan",
     slug: "peluncuran-portal-digital-rw-08-pondok-kopi",
     content:
-      "Kini informasi pengurus, kontak darurat, pengajuan surat pengantar, laporan warga, transparansi kas RW, hingga direktori UMKM warga dapat diakses melalui satu aplikasi PWA di HP Android maupun iPhone.",
+      "Mohon maaf apabila masih terdapat fitur atau data yang belum lengkap. Website Portal Digital RW 08 Pondok Kopi saat ini masih dalam tahap pengembangan (development) dan penyempurnaan. Masukan warga sangat kami harapkan.",
     cover_url: null,
     event_date: null,
     event_location: null,

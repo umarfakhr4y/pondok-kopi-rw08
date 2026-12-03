@@ -105,7 +105,7 @@ export function ComplaintForm({
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           >
             {COMPLAINT_CATEGORIES.map((c) => (
               <option key={c} value={c}>
@@ -122,7 +122,7 @@ export function ComplaintForm({
           <select
             value={rtNumber}
             onChange={(e) => setRtNumber(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           >
             {rtList.map((rt) => (
               <option key={rt} value={rt}>
@@ -143,7 +143,7 @@ export function ComplaintForm({
           value={title}
           onChange={(e) => setTitle(e.target.value)}
           placeholder="Contoh: Lampu jalan mati di depan Blok C"
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -157,7 +157,7 @@ export function ComplaintForm({
           value={location}
           onChange={(e) => setLocation(e.target.value)}
           placeholder="Contoh: Pertigaan Gang Melati RT 02"
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -171,7 +171,7 @@ export function ComplaintForm({
           value={description}
           onChange={(e) => setDescription(e.target.value)}
           placeholder="Jelaskan kondisi yang terjadi..."
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -199,7 +199,7 @@ export function ComplaintForm({
             type="checkbox"
             checked={isPublic}
             onChange={(e) => setIsPublic(e.target.checked)}
-            className="h-4 w-4 rounded border-slate-300 text-emerald-700"
+            className="h-4 w-4 rounded border-slate-300 text-sky-600"
           />
           <span className="text-slate-700">
             Tampilkan laporan di papan transparansi aduan warga
@@ -210,7 +210,7 @@ export function ComplaintForm({
             type="checkbox"
             checked={isAnonymous}
             onChange={(e) => setIsAnonymous(e.target.checked)}
-            className="h-4 w-4 rounded border-slate-300 text-emerald-700"
+            className="h-4 w-4 rounded border-slate-300 text-sky-600"
           />
           <span className="text-slate-700">
             Sembunyikan nama saya di daftar publik (Anonim)
@@ -221,7 +221,7 @@ export function ComplaintForm({
       <button
         type="submit"
         disabled={loading}
-        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-700 py-3 text-sm font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
+        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 py-3 text-sm font-semibold text-white hover:bg-sky-700 disabled:opacity-60"
       >
         {loading ? (
           <Loader2 className="h-4 w-4 animate-spin" />

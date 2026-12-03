@@ -79,8 +79,8 @@ export function FinancePortalClient({
     <div className="space-y-6">
       {/* Ringkasan Utama */}
       <div className="grid gap-3 sm:grid-cols-3">
-        <div className="rounded-2xl border border-emerald-200 bg-emerald-700 p-5 text-white">
-          <div className="flex items-center gap-2 text-emerald-100 text-xs font-medium">
+        <div className="rounded-2xl border border-sky-200 bg-sky-600 p-5 text-white">
+          <div className="flex items-center gap-2 text-sky-100 text-xs font-medium">
             <Wallet className="h-4 w-4" />
             Saldo Kas RW Saat Ini
           </div>
@@ -91,10 +91,10 @@ export function FinancePortalClient({
 
         <div className="rounded-2xl border border-slate-200 bg-white p-5">
           <div className="flex items-center gap-2 text-slate-500 text-xs font-medium">
-            <ArrowDownLeft className="h-4 w-4 text-emerald-600" />
+            <ArrowDownLeft className="h-4 w-4 text-sky-600" />
             Pemasukan ({monthFilter === "all" ? "Total" : monthFilter})
           </div>
-          <p className="mt-2 text-xl font-bold text-emerald-700">
+          <p className="mt-2 text-xl font-bold text-sky-600">
             {formatRupiah(periodIncome)}
           </p>
         </div>
@@ -119,13 +119,13 @@ export function FinancePortalClient({
           <div className="space-y-1">
             <div className="flex justify-between">
               <span className="font-medium text-slate-600">Pemasukan</span>
-              <span className="font-semibold text-emerald-700">
+              <span className="font-semibold text-sky-600">
                 {formatRupiah(periodIncome)}
               </span>
             </div>
             <div className="h-3 w-full rounded-full bg-slate-100 overflow-hidden">
               <div
-                className="h-full rounded-full bg-emerald-600 transition-all"
+                className="h-full rounded-full bg-sky-600 transition-all"
                 style={{ width: `${Math.round((periodIncome / maxFlow) * 100)}%` }}
               />
             </div>
@@ -197,7 +197,7 @@ export function FinancePortalClient({
                       className={cn(
                         "rounded-md px-2 py-0.5 text-[10px] font-bold uppercase",
                         tx.type === "income"
-                          ? "bg-emerald-100 text-emerald-800"
+                          ? "bg-sky-100 text-sky-800"
                           : "bg-rose-100 text-rose-800"
                       )}
                     >
@@ -230,7 +230,7 @@ export function FinancePortalClient({
                   <span
                     className={cn(
                       "text-sm font-bold font-mono",
-                      tx.type === "income" ? "text-emerald-700" : "text-rose-700"
+                      tx.type === "income" ? "text-sky-600" : "text-rose-700"
                     )}
                   >
                     {tx.type === "income" ? "+" : "-"}{" "}

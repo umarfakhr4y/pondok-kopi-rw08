@@ -32,7 +32,7 @@ export default async function AkunPage({
           </p>
           <Link
             href="/"
-            className="inline-block rounded-xl bg-emerald-700 px-4 py-2 text-xs font-semibold text-white"
+            className="inline-block rounded-xl bg-sky-600 px-4 py-2 text-xs font-semibold text-white"
           >
             Kembali ke Beranda
           </Link>

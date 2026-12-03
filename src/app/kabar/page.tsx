@@ -35,7 +35,7 @@ export default async function KabarPage({
     <div className="mx-auto max-w-5xl px-4 py-6 space-y-6">
       <div className="space-y-1">
         <h1 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2">
-          <Newspaper className="h-6 w-6 text-emerald-700" />
+          <Newspaper className="h-6 w-6 text-sky-600" />
           Kabar, Pengumuman &amp; Agenda
         </h1>
         <p className="text-sm text-slate-600">
@@ -51,7 +51,7 @@ export default async function KabarPage({
             className={cn(
               "shrink-0 rounded-xl px-4 py-2 text-xs font-semibold border transition-colors",
               activeType === tab.key
-                ? "bg-emerald-700 text-white border-emerald-700"
+                ? "bg-sky-600 text-white border-sky-700"
                 : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
             )}
           >
@@ -70,7 +70,7 @@ export default async function KabarPage({
             <Link
               key={post.id}
               href={`/kabar/${post.slug}`}
-              className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-2xs hover:border-emerald-300 transition-colors flex flex-col"
+              className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-2xs hover:border-sky-300 transition-colors flex flex-col"
             >
               {post.cover_url && (
                 // eslint-disable-next-line @next/next/no-img-element
@@ -83,7 +83,7 @@ export default async function KabarPage({
               <div className="p-5 space-y-2.5 flex-1 flex flex-col justify-between">
                 <div className="space-y-2">
                   <div className="flex items-center justify-between text-xs">
-                    <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 font-semibold text-emerald-800 capitalize">
+                    <span className="rounded-full bg-sky-50 border border-sky-200 px-2.5 py-0.5 font-semibold text-sky-800 capitalize">
                       {post.type} • {post.category}
                     </span>
                     <span className="text-slate-400">
@@ -102,13 +102,13 @@ export default async function KabarPage({
                   <div className="pt-3 border-t border-slate-100 space-y-1 text-xs text-slate-500">
                     {post.event_date && (
                       <p className="flex items-center gap-1.5">
-                        <CalendarDays className="h-3.5 w-3.5 text-emerald-700" />
+                        <CalendarDays className="h-3.5 w-3.5 text-sky-600" />
                         <span>{formatDate(post.event_date, true)}</span>
                       </p>
                     )}
                     {post.event_location && (
                       <p className="flex items-center gap-1.5">
-                        <MapPin className="h-3.5 w-3.5 text-emerald-700" />
+                        <MapPin className="h-3.5 w-3.5 text-sky-600" />
                         <span>{post.event_location}</span>
                       </p>
                     )}

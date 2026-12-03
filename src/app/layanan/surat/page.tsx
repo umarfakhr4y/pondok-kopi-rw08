@@ -22,7 +22,7 @@ export default async function SuratPage() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="space-y-1">
           <h1 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2">
-            <FileText className="h-6 w-6 text-emerald-700" />
+            <FileText className="h-6 w-6 text-sky-600" />
             Pengajuan Surat Pengantar
           </h1>
           <p className="text-sm text-slate-600">
@@ -32,7 +32,7 @@ export default async function SuratPage() {
         </div>
         <Link
           href="/layanan/pengaduan"
-          className="text-xs font-semibold text-emerald-700 hover:underline"
+          className="text-xs font-semibold text-sky-600 hover:underline"
         >
           Atau Buat Pengaduan Warga →
         </Link>
@@ -54,7 +54,7 @@ export default async function SuratPage() {
           <div className="flex justify-center gap-3">
             <Link
               href="/login?next=/layanan/surat"
-              className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800"
+              className="inline-flex items-center gap-2 rounded-xl bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-sky-700"
             >
               <LogIn className="h-4 w-4" />
               Masuk Akun

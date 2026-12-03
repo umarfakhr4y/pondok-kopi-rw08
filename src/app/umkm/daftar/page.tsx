@@ -20,7 +20,7 @@ export default async function UmkmDaftarPage() {
     <div className="mx-auto max-w-3xl px-4 py-6 space-y-6">
       <Link
         href="/umkm"
-        className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:underline"
+        className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-600 hover:underline"
       >
         <ArrowLeft className="h-4 w-4" />
         Kembali ke Direktori UMKM
@@ -28,7 +28,7 @@ export default async function UmkmDaftarPage() {
 
       <div className="space-y-1">
         <h1 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2">
-          <Store className="h-6 w-6 text-emerald-700" />
+          <Store className="h-6 w-6 text-sky-600" />
           Daftarkan Usaha / Jasa Warga
         </h1>
         <p className="text-sm text-slate-600">
@@ -50,7 +50,7 @@ export default async function UmkmDaftarPage() {
           </p>
           <Link
             href="/login?next=/umkm/daftar"
-            className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800"
+            className="inline-flex items-center gap-2 rounded-xl bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-sky-700"
           >
             <LogIn className="h-4 w-4" />
             Masuk Akun

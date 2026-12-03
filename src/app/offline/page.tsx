@@ -33,7 +33,7 @@ export default function OfflinePage() {
         </h1>
         <p className="text-sm text-slate-600">
           Koneksi internet sedang tidak tersedia. Halaman dinamis seperti
-          keuangan terbaru dan pengajuan surat memerlukan internet, namun{" "}
+          kabar terbaru dan pengajuan surat memerlukan internet, namun{" "}
           <strong>Kontak Darurat RW 08</strong> tetap dapat Anda hubungi di
           bawah ini.
         </p>
@@ -41,7 +41,7 @@ export default function OfflinePage() {
           <button
             type="button"
             onClick={() => window.location.reload()}
-            className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800"
+            className="inline-flex items-center gap-2 rounded-xl bg-sky-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-sky-700"
           >
             <RefreshCw className="h-4 w-4" />
             Coba Muat Ulang

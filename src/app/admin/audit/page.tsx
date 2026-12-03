@@ -39,7 +39,7 @@ export default async function AdminAuditPage() {
                 <span className="font-bold text-slate-900">
                   {log.actor_name ?? "Admin"}{" "}
                   <span className="font-normal text-slate-500">melakukan</span>{" "}
-                  <code className="rounded bg-slate-100 px-1.5 py-0.5 text-emerald-800">
+                  <code className="rounded bg-slate-100 px-1.5 py-0.5 text-sky-800">
                     {log.action}
                   </code>{" "}
                   pada{" "}

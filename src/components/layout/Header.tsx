@@ -1,11 +1,11 @@
 import Link from "next/link";
 import {
-  Building2,
   PhoneCall,
   ShieldCheck,
   UserCircle2,
   LogIn,
 } from "lucide-react";
+import { FEATURES } from "@/lib/features";
 import type { Profile, RwSettings } from "@/lib/types";
 
 interface HeaderProps {
@@ -20,7 +20,7 @@ const DESKTOP_LINKS = [
   { href: "/kabar", label: "Kabar & Agenda" },
   { href: "/galeri", label: "Galeri" },
   { href: "/layanan/surat", label: "Layanan Mandiri" },
-  { href: "/keuangan", label: "Keuangan" },
+  ...(FEATURES.finance ? [{ href: "/keuangan", label: "Keuangan" }] : []),
   { href: "/umkm", label: "UMKM" },
 ];
 
@@ -28,18 +28,13 @@ export function Header({ settings, profile }: HeaderProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4">
-        <Link href="/" className="flex items-center gap-2.5 min-w-0">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-700 text-white shadow-xs">
-            <Building2 className="h-5 w-5" />
-          </div>
-          <div className="min-w-0">
-            <p className="truncate text-sm font-bold text-slate-900">
-              {settings.rw_name}
-            </p>
-            <p className="truncate text-[11px] text-slate-500">
-              Kel. {settings.kelurahan}, {settings.kecamatan}
-            </p>
-          </div>
+        <Link href="/" className="flex items-center shrink-0">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/logo/rw08.jpg"
+            alt={settings.rw_name}
+            className="h-10 sm:h-11 w-auto max-w-[165px] object-contain rounded-md"
+          />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1">
@@ -76,7 +71,7 @@ export function Header({ settings, profile }: HeaderProps) {
           {profile ? (
             <Link
               href="/akun"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-800 hover:bg-emerald-100 transition-colors"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-sky-200 bg-sky-50 px-3 py-2 text-xs font-semibold text-sky-800 hover:bg-sky-100 transition-colors"
             >
               <UserCircle2 className="h-4 w-4" />
               <span className="max-w-[90px] truncate hidden sm:inline">
@@ -86,7 +81,7 @@ export function Header({ settings, profile }: HeaderProps) {
           ) : (
             <Link
               href="/login"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-3 py-2 text-xs font-semibold text-white hover:bg-emerald-800 transition-colors"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-sky-600 px-3 py-2 text-xs font-semibold text-white hover:bg-sky-700 transition-colors"
             >
               <LogIn className="h-3.5 w-3.5" />
               <span>Masuk</span>

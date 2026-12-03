@@ -1,4 +1,4 @@
-const CACHE_VERSION = "rw08-pwa-v3";
+const CACHE_VERSION = "rw08-pwa-v5";
 const OFFLINE_URL = "/offline";
 const PRECACHE_URLS = [
   "/offline",

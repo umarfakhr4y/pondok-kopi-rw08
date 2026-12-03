@@ -23,7 +23,7 @@ export default async function PengaduanPage() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="space-y-1">
           <h1 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2">
-            <Megaphone className="h-6 w-6 text-emerald-700" />
+            <Megaphone className="h-6 w-6 text-sky-600" />
             Aspirasi &amp; Pengaduan Warga
           </h1>
           <p className="text-sm text-slate-600">
@@ -33,7 +33,7 @@ export default async function PengaduanPage() {
         </div>
         <Link
           href="/layanan/surat"
-          className="text-xs font-semibold text-emerald-700 hover:underline"
+          className="text-xs font-semibold text-sky-600 hover:underline"
         >
           ← Ke Layanan Surat Pengantar
         </Link>
@@ -55,7 +55,7 @@ export default async function PengaduanPage() {
               </p>
               <Link
                 href="/login?next=/layanan/pengaduan"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-700 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-sky-600 py-2.5 text-sm font-semibold text-white hover:bg-sky-700"
               >
                 <LogIn className="h-4 w-4" />
                 Masuk Akun Warga
@@ -117,7 +117,7 @@ export default async function PengaduanPage() {
                       />
                     )}
                     {cmp.admin_response && (
-                      <div className="rounded-xl bg-emerald-50 border border-emerald-100 p-3 text-xs text-emerald-900">
+                      <div className="rounded-xl bg-sky-50 border border-sky-100 p-3 text-xs text-sky-900">
                         <strong>Tanggapan Pengurus:</strong> {cmp.admin_response}
                       </div>
                     )}

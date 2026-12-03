@@ -91,7 +91,7 @@ export function LoginForm({
       )}
 
       {statusMsg && (
-        <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-xs font-medium text-emerald-800">
+        <div className="rounded-xl border border-sky-200 bg-sky-50 p-3 text-xs font-medium text-sky-800">
           {statusMsg}
         </div>
       )}
@@ -113,7 +113,7 @@ export function LoginForm({
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="warga@email.com"
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -128,14 +128,14 @@ export function LoginForm({
           value={password}
           onChange={(e) => setPassword(e.target.value)}
           placeholder="••••••••"
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
       <button
         type="submit"
         disabled={loading}
-        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-700 py-3 text-sm font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
+        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 py-3 text-sm font-semibold text-white hover:bg-sky-700 disabled:opacity-60"
       >
         {loading ? (
           <Loader2 className="h-4 w-4 animate-spin" />
@@ -149,7 +149,7 @@ export function LoginForm({
         Belum punya akun warga?{" "}
         <Link
           href="/register"
-          className="font-semibold text-emerald-700 hover:underline"
+          className="font-semibold text-sky-600 hover:underline"
         >
           Daftar Sekarang
         </Link>
@@ -221,12 +221,12 @@ export function RegisterForm({
   if (successMsg) {
     return (
       <div className="space-y-4 text-center">
-        <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900">
+        <div className="rounded-xl border border-sky-200 bg-sky-50 p-4 text-sm text-sky-900">
           {successMsg}
         </div>
         <Link
           href="/login"
-          className="inline-flex w-full items-center justify-center rounded-xl bg-emerald-700 py-3 text-sm font-semibold text-white hover:bg-emerald-800"
+          className="inline-flex w-full items-center justify-center rounded-xl bg-sky-600 py-3 text-sm font-semibold text-white hover:bg-sky-700"
         >
           Ke Halaman Login
         </Link>
@@ -258,7 +258,7 @@ export function RegisterForm({
           value={fullName}
           onChange={(e) => setFullName(e.target.value)}
           placeholder="Contoh: Budi Santoso"
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -273,7 +273,7 @@ export function RegisterForm({
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="0812xxxxxxxx"
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           />
         </div>
 
@@ -284,7 +284,7 @@ export function RegisterForm({
           <select
             value={rtNumber}
             onChange={(e) => setRtNumber(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
           >
             {rtList.map((rt) => (
               <option key={rt} value={rt}>
@@ -305,7 +305,7 @@ export function RegisterForm({
           value={houseAddress}
           onChange={(e) => setHouseAddress(e.target.value)}
           placeholder="Contoh: Jl. Pondok Kopi Selatan Blok C2 No. 10"
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -319,7 +319,7 @@ export function RegisterForm({
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="nama@email.com"
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -334,14 +334,14 @@ export function RegisterForm({
           value={password}
           onChange={(e) => setPassword(e.target.value)}
           placeholder="••••••••"
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
       <button
         type="submit"
         disabled={loading}
-        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-700 py-3 text-sm font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
+        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 py-3 text-sm font-semibold text-white hover:bg-sky-700 disabled:opacity-60"
       >
         {loading ? (
           <Loader2 className="h-4 w-4 animate-spin" />
@@ -355,7 +355,7 @@ export function RegisterForm({
         Sudah punya akun?{" "}
         <Link
           href="/login"
-          className="font-semibold text-emerald-700 hover:underline"
+          className="font-semibold text-sky-600 hover:underline"
         >
           Masuk di sini
         </Link>

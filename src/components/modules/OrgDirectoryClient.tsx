@@ -18,8 +18,10 @@ const CATEGORIES: Array<{ key: "all" | OrgCategory; label: string }> = [
 
 export function OrgDirectoryClient({
   members,
+  isAuthenticated = false,
 }: {
   members: OrganizationMember[];
+  isAuthenticated?: boolean;
 }) {
   const [activeTab, setActiveTab] = useState<"all" | OrgCategory>("all");
   const [search, setSearch] = useState("");
@@ -46,7 +48,7 @@ export function OrgDirectoryClient({
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Cari nama pengurus, jabatan, atau RT..."
-          className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm focus:border-emerald-500 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm focus:border-sky-500 focus:outline-none"
         />
       </div>
 
@@ -59,7 +61,7 @@ export function OrgDirectoryClient({
             className={cn(
               "shrink-0 rounded-xl px-3.5 py-2 text-xs font-semibold transition-colors border",
               activeTab === cat.key
-                ? "bg-emerald-700 text-white border-emerald-700"
+                ? "bg-sky-600 text-white border-sky-700"
                 : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
             )}
           >
@@ -96,7 +98,7 @@ export function OrgDirectoryClient({
                       className="h-12 w-12 shrink-0 rounded-xl object-cover border border-slate-200"
                     />
                   ) : (
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-100 font-bold text-emerald-800 text-sm">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sky-100 font-bold text-sky-800 text-sm">
                       {m.category === "security" ? (
                         <Shield className="h-5 w-5" />
                       ) : (
@@ -112,7 +114,7 @@ export function OrgDirectoryClient({
                     <h3 className="mt-1 font-bold text-slate-900 text-sm truncate">
                       {m.name}
                     </h3>
-                    <p className="text-xs text-emerald-700 font-medium">
+                    <p className="text-xs text-sky-600 font-medium">
                       {m.position}
                     </p>
                     {m.period && (
@@ -123,7 +125,7 @@ export function OrgDirectoryClient({
                   </div>
                 </div>
 
-                {m.phone && (
+                {isAuthenticated && m.phone && (
                   <div className="flex gap-2 pt-2 border-t border-slate-100">
                     <a
                       href={`tel:${m.phone}`}
@@ -139,7 +141,7 @@ export function OrgDirectoryClient({
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg bg-emerald-600 py-2 text-xs font-semibold text-white hover:bg-emerald-700"
+                      className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg bg-sky-600 py-2 text-xs font-semibold text-white hover:bg-sky-700"
                     >
                       <MessageCircle className="h-3.5 w-3.5" />
                       WhatsApp

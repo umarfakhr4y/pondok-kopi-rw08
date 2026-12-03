@@ -9,8 +9,9 @@ import {
   Users,
   Wallet,
 } from "lucide-react";
+import { FEATURES } from "@/lib/features";
 import { createClient } from "@/lib/supabase/server";
-import { formatRupiah } from "@/lib/utils";
+import { cn, formatRupiah } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
 
@@ -52,7 +53,9 @@ export default async function AdminDashboardPage() {
     supabase
       .from("emergency_contacts")
       .select("id", { count: "exact", head: true }),
-    supabase.from("finance_transactions").select("type, amount"),
+    FEATURES.finance
+      ? supabase.from("finance_transactions").select("type, amount")
+      : Promise.resolve({ data: [] as Array<{ type: string; amount: number }> }),
   ]);
 
   const txs = financeRes.data ?? [];
@@ -84,13 +87,17 @@ export default async function AdminDashboardPage() {
       icon: Store,
       tone: "text-sky-700 bg-sky-50 border-sky-200",
     },
-    {
-      label: "Saldo Kas RW",
-      value: formatRupiah(balance),
-      href: "/admin/keuangan",
-      icon: Wallet,
-      tone: "text-emerald-700 bg-emerald-50 border-emerald-200",
-    },
+    ...(FEATURES.finance
+      ? [
+          {
+            label: "Saldo Kas RW",
+            value: formatRupiah(balance),
+            href: "/admin/keuangan",
+            icon: Wallet,
+            tone: "text-sky-600 bg-sky-50 border-sky-200",
+          },
+        ]
+      : []),
   ];
 
   const shortcuts = [
@@ -132,14 +139,19 @@ export default async function AdminDashboardPage() {
         </p>
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div
+        className={cn(
+          "grid gap-4 sm:grid-cols-2",
+          FEATURES.finance ? "lg:grid-cols-4" : "lg:grid-cols-3"
+        )}
+      >
         {stats.map((s) => {
           const Icon = s.icon;
           return (
             <Link
               key={s.href}
               href={s.href}
-              className="rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs hover:border-emerald-300 transition-colors space-y-3"
+              className="rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs hover:border-sky-300 transition-colors space-y-3"
             >
               <div
                 className={`inline-flex h-10 w-10 items-center justify-center rounded-xl border ${s.tone}`}
@@ -164,7 +176,7 @@ export default async function AdminDashboardPage() {
             <Link
               key={item.href}
               href={item.href}
-              className="rounded-2xl border border-slate-200 bg-white p-4 flex items-center gap-3 hover:border-emerald-300 transition-colors"
+              className="rounded-2xl border border-slate-200 bg-white p-4 flex items-center gap-3 hover:border-sky-300 transition-colors"
             >
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-slate-100 text-slate-700">
                 <Icon className="h-5 w-5" />
